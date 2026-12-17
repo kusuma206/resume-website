@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Student Name</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://jquery.com"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Your Full Name</h1>
+            <ul>
+                <li><a href="index.html" class="active">Resume</a></li>
+                <li><a href="biodata.html">Bio-data</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Career Objective</h2>
+            <p>A dedicated Computer Science student seeking an entry-level software development role to apply web technologies and problem-solving skills.</p>
+        </section>
+
+        <section class="card">
+            <h2>Education</h2>
+            <table>
+                <tr>
+                    <th>Qualification</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                    <th>Percentage/CGPA</th>
+                </tr>
+                <tr>
+                    <td>B.E. / B.Tech (CSE)</td>
+                    <td>Your College Name, Bengaluru</td>
+                    <td>2023 – 2027</td>
+                    <td>8.8 CGPA</td>
+                </tr>
+                <tr>
+                    <td>Class XII (PUC)</td>
+                    <td>Your PU College Name</td>
+                    <td>2023</td>
+                    <td>91%</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>Technical Skills</h2>
+            <ul class="skills-list">
+                <li>HTML5, CSS3, JavaScript, jQuery</li>
+                <li>PHP & MySQL</li>
+                <li>C, C++, Java, Python</li>
+            </ul>
+            <button id="toggleProjects">Show / Hide Academic Projects</button>
+            <div id="projectDetails" style="display:none; margin-top:10px;">
+                <p><strong>Online Registration Portal:</strong> Built a full-stack web form using HTML, jQuery, and PHP.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Your Full Name | <a href="biodata.html">View Bio-data &rarr;</a></p>
+    </footer>
+
+    <script>
+        $(document).ready(function() {
+            $("#toggleProjects").click(function() {
+                $("#projectDetails").slideToggle();
+            });
+        });
+    </script>
+</body>
+</html>
